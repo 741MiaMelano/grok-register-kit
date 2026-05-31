@@ -1,0 +1,15 @@
+name = "grok-temp-mail"
+main = "src/worker.js"
+compatibility_date = "2026-05-28"
+compatibility_flags = ["nodejs_compat"]
+workers_dev = true
+
+[vars]
+MAIL_DOMAIN = "example.com"
+TOKEN_TTL_SECONDS = "86400"
+MAX_MAILS_PER_BOX = "80"
+BACKEND_BASE = "https://dashboard.example.com/__temp_mail_backend"
+
+[[routes]]
+pattern = "mail-api.example.com"
+custom_domain = true
